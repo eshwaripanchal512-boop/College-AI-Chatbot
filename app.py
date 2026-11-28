@@ -32,4 +32,4 @@ def chat():
     return jsonify({"reply": "Sorry, I don't know that. Please ask about college facilities."})
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
